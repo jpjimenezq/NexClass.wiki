@@ -35,6 +35,6 @@ Welcome to the NexClass wiki!
    4. [Retrospective 4](#)
 
 ## 3. Activities
-   1. [Product vision](PruductVision.md)
+   1. [Product vision](PruductVision)
 
 

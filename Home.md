@@ -35,6 +35,7 @@ Welcome to the NexClass wiki!
    4. [Retrospective 4](#)
 
 ## 3. Activities
-   1. [Product vision](PruductVision)
+   1. [Team members](TeamMembers)
+   2. [Product vision](PruductVision)
 
 

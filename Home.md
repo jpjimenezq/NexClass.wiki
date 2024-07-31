@@ -37,5 +37,6 @@ Welcome to the NexClass wiki!
 ## 3. Activities
    1. [Team members](TeamMembers)
    2. [Product vision](PruductVision)
+   3. [ER Diagram](ERDiagram)
 
 

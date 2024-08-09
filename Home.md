@@ -20,7 +20,7 @@ Welcome to the NexClass wiki!
    7. [Weekly 7: 2024-03-11](Weekly 7)
    8. [Weekly 8: 2024-03-19](Weekly 8)
    9. [Weekly 9: 2024-04-04](Weekly 9)
-   10. [Weekly 10: 2024-04-11](Weekly 10)
+   10. [Weekly 10: 2024-04-11](Weekly10)
    11. [Weekly 11: 2024-04-16](Weekly 11)
    12. [Weekly 12: 2024-04-23](Weekly 12)
    13. [Weekly 13: 2024-05-02](Weekly 13)

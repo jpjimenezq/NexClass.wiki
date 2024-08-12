@@ -134,7 +134,7 @@ Temporarily store user and session data to improve performance and reduce loadin
 
 * Testing and Validation: The software must undergo rigorous quality tests, so that the final product has the appropriate quality standards.
 
-**Criticality of the Application: **
+**Criticality of the Application:**
 * Continuous Availability: The platform must be available continuously and the reliability of the data must be correct so that people can learn the things they really need to learn and not other things.
 
 **Physical/Mental Considerations:**

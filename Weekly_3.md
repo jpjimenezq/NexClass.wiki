@@ -1,4 +1,4 @@
-# Weekly 1: 2024-07-17
+# Weekly 3: 2024-07-31
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?

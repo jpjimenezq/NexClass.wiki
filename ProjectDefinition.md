@@ -41,7 +41,7 @@ NCs will have compatibility with:
 
 **Communications interfaces:**
 * Email: Django Email Framework: NC could use the Django email system to send notifications, reservation confirmations, and reminders to users.
-* IA chat-bot: The use of artificial intelligence to create a chat bot that interacts with the user in a dynamic and interactive way. Possibly using 
+* IA chat-bot: The use of artificial intelligence to create a chat bot that interacts with the user in a dynamic and interactive way. Possibly using Chatgpt API.
 	
 **Memory:**
 Temporarily store user and session data to improve performance and reduce loading times. in addition to efficient management of storage and loading of files shared during sessions, such as documents, presentations, and videos.
@@ -57,4 +57,28 @@ Temporarily store user and session data to improve performance and reduce loadin
 * Multi-Browser Support: Ensure compatibility with major browsers (Chrome, Firefox, Safari, Edge)
 * Personalization: Possibility of customizing the user experience according to the specific needs of educators or educational institutions.
 * Scalability: The system design will allow its scalability to handle an increasing number of users and sessions without compromising performance.
+
+![image](https://github.com/user-attachments/assets/f6f49335-8c0e-4f14-a530-5581352a20e8)
+
+### 1.3.2 Product funtions
+**Profile Management:**
+* Users can create and manage their profiles, including updating personal information, preferences, and privacy settings.
+* Educators can add information about their skills, experience, and availability.
+
+**Search and Comparison of Educators:**
+* Users can search for educators based on various criteria such as subject, location, availability, qualifications, and price.
+* NC  will provide tools to compare different educators based on these criteria, allowing users to make informed decisions.
+* Artificial intelligence: if the student has problems finding his tutor, the use of a chatbot with AI will facilitate the comparison process.
+
+**Reservation System:**
+* Users can book sessions with educators directly through the platform, selecting the time, date, and duration of the session.
+* Educators can accept or reject booking requests, and manage their calendar efficiently.
+
+**Feedback and Rating System:**
+* Users can leave feedback and rate educators after each session, which helps maintain the quality of educational offerings on the platform.
+* Educators can also rate the experience with students.
+
+**Notifications and Reminders:**
+* Sending push notifications and reminders for upcoming sessions, profile updates, or new messages on the platform.
+
 

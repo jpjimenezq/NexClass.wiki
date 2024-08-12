@@ -83,6 +83,7 @@ Temporarily store user and session data to improve performance and reduce loadin
 
 ### 1.3.3 User characteristics
 **Students:**
+
 **Age and Educational Level:**
 * Variety of age groups, from young students at basic school levels to adults seeking continuing or professional education.
 * Diverse educational level, ranging from basic education to advanced or specialized levels.
@@ -90,6 +91,7 @@ Temporarily store user and session data to improve performance and reduce loadin
 * All types of students with different experiences, from the newest to people with more experience who require some specific information.
 
 **Educators:**
+
 **Training and Professional Experience:**
 * Educators with diverse professional experience and academic training, who can range from recent graduates to professionals with years of experience in their field.
 **Competencies:**

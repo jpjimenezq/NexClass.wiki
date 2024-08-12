@@ -1,4 +1,4 @@
-# 1. Intruductio
+# 1. Intruduction
 ## 1.1 Purpose
 NexClass is being developed as an innovative and comprehensive web application with the mission of taking the educational learning methods into new ways with technologies connecting individuals with a diverse disposition of qualified educators. The primary objective of NexClass is to create a versatile platform that addresses the evolving needs of learners across all age groups and backgrounds, offering access to expert instruction in academic subjects, music, fitness, professional development, and beyond.
 
@@ -16,3 +16,45 @@ NC will offer a range of functionalities aimed at increasing both the learner’
 The application of NC is inclusive with everyone, targeting a diverse user base that spans different age groups and learning needs. For learners, the platform offers the flexibility to access a wide variety of educational services in one place, making learning more accessible, personalized, and convenient. For educators, NC provides a powerful tool to manage their services, expand their reach, and interact with students in an organized and efficient manner. The platform’s objectives include access to quality education, enhancing the personalization of learning experiences, and supporting the professional development of educators. The ultimate goal is to establish NC as a leading platform in the educational sector, continuously improving to meet the evolving needs of its users.
 
 This scope aligns with higher-level specifications and system requirements, ensuring that NC is developed with a focus on scalability, security, and user satisfaction. The software will be built using the latest technologies to guarantee a smooth and efficient user experience while maintaining the highest standards of data protection and privacy. By adhering to these principles, NC aims to become a trusted and essential tool in the education.
+
+## 1.3 Product Overview
+### 1.3.1 Product perspetive
+**System interfaces:**
+* Integration with AI-based recommendation engines: Connection with AI platforms to suggest personalized courses, instructors, or resources based on user preferences and behaviors.
+
+**User interfaces:**
+* Personalized control panel: For both students and educators, with profile management options, course search, and progress tracking.
+* Search Engine and Filters: So students can find instructors based on specific criteria such as subjects, qualifications, availability, and cost.
+* Reservation system: Interface to schedule sessions, with integrated calendar and notifications.
+* Feedback and ratings: Spaces for users to leave reviews and ratings of the instructors and sessions.
+
+**Hardware interfaces:**
+NCs will have compatibility with: 
+* Desktop devices: PCs and laptops that run modern web browsers.
+* Mobile devices: which can also run modern browsers.
+
+**Software interfaces:**
+* Database: allowing SQL queries through Python objects. This makes database abstraction easier.
+* Templates and Rendering: To render dynamic views, allowing server data to be displayed on the frontend in an interactive and stylized way.
+* Django Admin: Leverage the Django admin panel to manage data models, users, and dynamic content, allowing system administrators to perform management tasks without needing to intervene in the code.
+* Django Authentication System: Use of the Django authentication system for user management, including functionalities such as login, registration, password recovery, and access permissions based on groups or roles.
+
+**Communications interfaces:**
+* Email: Django Email Framework: NC could use the Django email system to send notifications, reservation confirmations, and reminders to users.
+* IA chat-bot: The use of artificial intelligence to create a chat bot that interacts with the user in a dynamic and interactive way.
+	
+**Memory:**
+Temporarily store user and session data to improve performance and reduce loading times. in addition to efficient management of storage and loading of files shared during sessions, such as documents, presentations, and videos.
+
+**Operations:**
+* Logging in and out: Django Authentication System: NC could use Django's built-in authentication system to securely manage user login and logout.
+* Reservation and cancellation: Management of the life cycle of reservations, including creation, modification, and cancellation.
+* Real-time monitoring: Monitor performance and activity in real time to ensure stable service.
+* Error Handling: Failure recovery system, including friendly error messages and automatic retry procedures.
+
+**Site adaptation requirements:**
+* Adaptation to Different Devices: The site must be optimized to adapt to different screen sizes and devices (desktop, tablets, mobile) using a responsive design.
+* Multi-Browser Support: Ensure compatibility with major browsers (Chrome, Firefox, Safari, Edge)
+* Personalization: Possibility of customizing the user experience according to the specific needs of educators or educational institutions.
+* Scalability: The system design will allow its scalability to handle an increasing number of users and sessions without compromising performance.
+

@@ -130,3 +130,47 @@ Temporarily store user and session data to improve performance and reduce loadin
 
 **Physical/Mental Considerations:**
 * Cognitive Loads: The user interface should be intuitive to minimize cognitive load, but this could be limited by the need to include a large number of functionalities and options in the platform.
+
+##1.4 Definitions
+NC: NexClass
+
+# References
+**Sample Input/Output Formats, Descriptions of Cost Analysis Studies, or Results of User Surveys:**
+* Sample Input/Output Formats: 
+* User Registration Form: Fields such as name, email address, password, and learning preferences.
+* Educator Search: Search criteria such as subject, location, availability, and price range.
+* Booking Confirmation: Booking summary details, including educator name, session date and time, and cost.
+* Output: Examples of expected results, such as the list of educators that match the search criteria and the reservation confirmation that the user receives after completing a transaction.
+
+**Descriptions of Cost Analysis Studies:**
+* Development Costs: Estimates of the costs associated with the initial development of the platform, including software development costs, server infrastructure, and software licenses. (In this case, for the moment we will only have the cost of the artificial intelligence that we want to implement)
+* Operating Costs: Recurring expenses for the maintenance and operation of the platform, such as server costs, technical support, and security updates. (In this case we do not observe any cost)
+* Profitability Study: NexCLass is a non-profit organization so it does not expect profitability
+
+**Results of User Surveys:**
+* Survey of Potential Users: Results of surveys conducted with potential students and educators about the desired features of an online education platform.
+* Feedback on Prototypes: User opinions on test versions of the platform, including suggestions for improvements and usability evaluations
+* Results and expectations of the project manager, THE TEACHER IN QUESTION, who will be the one who guides through the development.
+
+**Supporting or Background Information:**
+* Technical Documentation: Information on the technologies used in NC development, such as Django for the backend and web technologies for the user interface.
+* Standards and Good Practices: References to web accessibility standards (WCAG) and recommended practices for security on educational platforms.
+* Project Context: Description of the current problem in the online educational market, such as the difficulty in finding qualified educators and the need for a comprehensive platform to manage reservations and payments.
+
+**Description of the Problems to be Solved by the Software:**
+* Difficulty Finding Educators: The platform addresses the lack of effective tools to search and compare educators online.
+* Reservations and Payments Management: Solve the complexity of managing reservations and payments in an integrated and secure way.
+* Accessibility to Educational Resources: Facilitates access to a wide range of educational resources and services in a centralized and personalized way.
+* Difficulty in finding educational services easily: hence the inclusion of the chatbot with AI
+
+**Special Packaging Instructions:**
+* Packaging the Code: 
+* The Django project source code must be packaged in a compressed file such as .zip or .tar.gz. This file should contain all the project files, including: Django project directories (manage.py, settings.py, etc.).
+* Any static or media files needed by the application. Configuration and necessary files for using AI
+* Package Contents:
+* Source Code: The project code, excluding automatically generated files such as cache files.
+* Dependencies: A requirements.txt file or Pipfile that lists all the Python dependencies required for the project.
+* Environment Configuration: Include a README.md file with configuration instructions and a setup.py file if necessary to install dependencies or configure the environment.
+* Documentation: Include technical documentation that explains how to install, configure and deploy the project.
+* Security Considerations:
+* Data Protection: Ensure that the platform complies with data security standards, including the protection of personal information and payment details.

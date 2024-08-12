@@ -326,5 +326,38 @@ NC: NexClass
 * Reviews: Retained indefinitely as long as the associated class or professor profile exists.
 * Resources: Retained as long as the associated class is active or relevant. Can be archived or deleted as needed.
 
+## 3.6 Desing constraints
+**Compatibility with Legacy Systems**
 
+* Description: NexClass should be compatible with existing learning management systems (LMS) that may be in use by educational institutions or individual users. This includes the ability to integrate data from these systems through standard formats, such as SCORM, and APIs that enable interoperability. 
+* Impact: Database design and application architecture must consider this compatibility, which may require implementing adapters or using middleware to facilitate integration.
+
+**Compliance with Data Protection Regulations (GDPR)**
+
+* NexClass must comply with the General Data Protection Regulation (GDPR) of the European Union, guaranteeing the protection of users' personal data, especially regarding obtaining consent, the possibility of access, modification and deletion of data , and safety in its handling.
+
+**Performance and Scalability**
+
+* NexClass must be able to handle a high volume of concurrent users, especially during peak hours, without compromising performance. This includes the need to optimize database queries, implement caching strategies, and use load balancing techniques.
+* Impact: The architecture should be designed to be highly scalable and capable of handling the expected user traffic, using monitoring and optimization tools to maintain optimal performance.
+
+**Use of Specific Technologies (Django)**
+
+* Description: The platform must be developed using the Django framework for the backend, in conjunction with a frontend based on compatible technologies. This decision imposes limitations on how functionality and data handling can be structured within the application.
+* Impact: Design options are restricted to what the Django framework allows, which affects the structure of the project, the choice of libraries, and how additional services are integrated.
+
+**Payment Management**
+ 
+* Description: NexClass must integrate a secure and reliable payment solution that allows users to carry out transactions within the platform. This integration must comply with financial security regulations, such as PCI DSS, and support multiple payment methods (credit cards, debit cards, etc.). 
+* Impact: System design should include additional encryption mechanisms and security measures to protect users' financial information. Additionally, the architecture must be compatible with the APIs of the chosen payment providers, which could limit implementation options and require additional security testing.
+
+**Accessibility**
+
+* Description: NexClass must comply with web accessibility standards
+* Impact: User interface design and technology selection should align with accessibility best practices, which may include support for screen readers, closed captioning, and other aids.
+
+# 4 Video
+
+# 5 Project management
+https://github.com/jpjimenezq/NexClass
 

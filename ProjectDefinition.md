@@ -265,7 +265,9 @@ NC: NexClass
 * Changes made by users (e.g., scheduling updates, profile edits) should be synchronized across all relevant system components within 1 minute , ensuring real-time data consistency.
 
 ## 3.5 Logical database requirements
+
 **Types of Information Used by Various Functions:**
+
 * User Management: Information about users, including their names, email addresses, passwords, registration dates, and profile pictures. This is managed in the usuario table.
 * Class Management: Information regarding classes such as title, description, category, date, duration, cost, and modality, managed in the clase table.
 * Reservation System: Information about reservations, including the class reserved, student involved, reservation date, and status. This data is in the reserva table.
@@ -274,7 +276,9 @@ NC: NexClass
 * Student Management: Information about students, their user profiles, and favorite classes or professors, found in the estudiante table.
 * Review System: Information on reviews including ratings, comments, and the date of the review. This is managed in the reseña table.
 * Resource Management: Information about resources associated with classes, such as titles, descriptions, types, costs, and URLs, found in the recurso table.
+
 **Frequency of Use:**
+
 * User Management: Accessed frequently during user registration, login, and profile updates.
 * Class Management: Regularly accessed by students searching for and booking classes, and by professors managing their offerings.
 * Reservation System: Accessed whenever a student makes or views a reservation.
@@ -283,12 +287,16 @@ NC: NexClass
 * Student Management: Accessed when students log in, update their profiles, or search for favorite classes/professors.
 * Review System: Accessed whenever a student posts a review or other students view them.
 * Resource Management: Accessed when resources are uploaded or viewed by students.
+
 **Accessing Capabilities:**
+
 * Admin Users: Full access to all tables for management and monitoring.
 * Students: Access to usuario, estudiante, clase, reserva, pago, reseña, and recurso tables for actions like viewing, booking, paying, and reviewing classes.
 * Professors: Access to usuario, profesor, clase, reseña, and recurso tables for actions like managing their profile, classes, and resources.
 * System Components: Automated access to all tables for processes such as payment processing, sending notifications, and generating reports.
-*Data Entities and Their Relationships:**
+
+**Data Entities and Their Relationships:**
+
 * Entities: The primary entities include usuario, profesor, estudiante, clase, reserva, pago, reseña, and recurso.
 * Relationships:
 * Each usuario can be linked to a profesor or estudiante.
@@ -297,7 +305,9 @@ NC: NexClass
 * Each reserva has an associated pago.
 * Each clase can have multiple reseña.
 * Each clase can be linked to multiple recurso.
+
 **Integrity Constraints:**
+
 * Primary Key Constraints: Each table has a primary key (UsuarioID, ProfesorID, EstudianteID, ClaseID, ReservaID, PagoID, ReseñaID, RecursoID) ensuring the uniqueness of records.
 * Foreign Key Constraints:
 * EstudianteID in reseña, reserva, and pago tables.
@@ -307,7 +317,9 @@ NC: NexClass
 * Not Null Constraints: Fields such as Nombre, Correo, Contraseña, Titulo, Fecha are mandatory.
 * Unique Constraints: Fields like Correo must be unique to prevent duplicate user registrations.
 * Referential Integrity: Ensuring that references between tables are consistent and that no orphan records exist.
+
 **Data Retention Requirements:**
+
 * User Data: Retained indefinitely, with the option for users to request account deletion, which anonymizes personal data but retains transactional records for auditing.
 * Class and Reservation Data: Retained indefinitely for historical reference, reporting, and compliance purposes.
 * Payment Records: Retained for a minimum of 5 years to comply with financial regulations.

@@ -357,6 +357,7 @@ NC: NexClass
 * Impact: User interface design and technology selection should align with accessibility best practices, which may include support for screen readers, closed captioning, and other aids.
 
 # 4 Video
+https://youtu.be/DmrfSTd_hI4
 
 # 5 Project management
 https://github.com/jpjimenezq/NexClass

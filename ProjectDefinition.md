@@ -34,14 +34,14 @@ NCs will have compatibility with:
 * Mobile devices: which can also run modern browsers.
 
 **Software interfaces:**
-* Database: allowing SQL queries through Python objects. This makes database abstraction easier.
+* Database: allowing SQL queries through Python models. This makes database abstraction easier.
 * Templates and Rendering: To render dynamic views, allowing server data to be displayed on the frontend in an interactive and stylized way.
 * Django Admin: Leverage the Django admin panel to manage data models, users, and dynamic content, allowing system administrators to perform management tasks without needing to intervene in the code.
 * Django Authentication System: Use of the Django authentication system for user management, including functionalities such as login, registration, password recovery, and access permissions based on groups or roles.
 
 **Communications interfaces:**
 * Email: Django Email Framework: NC could use the Django email system to send notifications, reservation confirmations, and reminders to users.
-* IA chat-bot: The use of artificial intelligence to create a chat bot that interacts with the user in a dynamic and interactive way.
+* IA chat-bot: The use of artificial intelligence to create a chat bot that interacts with the user in a dynamic and interactive way. Possibly using 
 	
 **Memory:**
 Temporarily store user and session data to improve performance and reduce loading times. in addition to efficient management of storage and loading of files shared during sessions, such as documents, presentations, and videos.

@@ -82,7 +82,7 @@ Temporarily store user and session data to improve performance and reduce loadin
 * Sending push notifications and reminders for upcoming sessions, profile updates, or new messages on the platform.
 
 ### 1.3.3 User characteristics
-* **Students:**
+**Students:**
 
 * **Age and Educational Level:**
 * * Variety of age groups, from young students at basic school levels to adults seeking continuing or professional education.
@@ -90,7 +90,7 @@ Temporarily store user and session data to improve performance and reduce loadin
 * **Experience:**
 * * All types of students with different experiences, from the newest to people with more experience who require some specific information.
 
-* **Educators:**
+**Educators:**
 
 * **Training and Professional Experience:**
 * * Educators with diverse professional experience and academic training, who can range from recent graduates to professionals with years of experience in their field.

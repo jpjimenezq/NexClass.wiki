@@ -187,3 +187,65 @@ NC: NexClass
 ![image](https://github.com/user-attachments/assets/a22abebb-f9fe-46a3-bb61-8b071f724afd)
 ![image](https://github.com/user-attachments/assets/40ac85ed-60bc-4e76-a779-3c3d4440468c)
 
+## 3.2 Functions
+1. **Login / Register**
+    The system *shall* allow users to log in and register with a secure authentication process.
+
+2. **Search with Different Filters**
+    The system *shall* provide search functionality with different filters to help users find teachers or courses.
+
+3. **Add Favorite Teacher or Category**
+    The system *shall* allow users to add a teacher or category to their favorites for quick access.
+
+4. **Rating**
+    The system *shall* enable users to rate teachers and courses after they’ve completed a session.
+
+5. **Profile and Credential Modification**
+    The system *shall* allow users to modify their profile information and credentials.
+
+6. **View Teacher or Course Data**
+    The system *shall* allow users to view detailed data about teachers or courses.
+
+7. **Class Reservation or Classes**
+    The system *shall* allow users to reserve classes or book sessions with teachers.
+
+8. **Payment System**
+    The system *shall* support secure payment processing for classes and services.
+
+9. **Student Resources System**
+    The system *could* provide resources for students, such as study materials or guides.
+
+10. **Chat with AI to Understand which Professional to Look for**
+    The system *shall* include an AI chat feature to help users find the right professional based on their needs.
+
+11. **Create Call or Meeting (Teams, Meet, Zoom, etc.)**
+    The system *could* allow users to create calls or meetings using platforms like Teams, Meet, or Zoom.
+
+12. **Chat with Professionals**
+    The system *should* provide a chat feature for users to communicate directly with professionals.
+
+13. **Notification System**
+    The system *should* have a notification system to inform users of important updates or changes.
+
+14. **Teacher Comparison System**
+    The system *could* allow users to compare different teachers based on various criteria.
+
+15. **Personal Blog for Teachers Only**
+    The system *could* provide a personal blog feature for teachers to share content with students.
+
+16. **Ranking System**
+    The system *should* include a ranking system to display top-rated teachers or courses.
+
+17. **Sale of Courses or Extra Content**
+    The system *could* allow the sale of courses or additional content for users.
+
+18. **Change Language**
+    The system *could* allow users to change the language of the interface.
+
+19. **Tests (Quiz or Exam)**
+    The system *should* provide the ability to create and take quizzes or exams.
+
+20. **Change Page Theme**
+    The system *could* allow users to change the theme of the page for a personalized experience.
+
+

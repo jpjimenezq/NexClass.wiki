@@ -178,10 +178,12 @@ NC: NexClass
 # 3. Specific requirements
 ## 3.1 External interfaces
 **Django Email Framework:**
+
 ![image](https://github.com/user-attachments/assets/243b84eb-eb83-422a-bc9b-263a143c36e5)
 ![image](https://github.com/user-attachments/assets/6c607cd5-90bd-491a-9227-c3c8fae957d8)
 
 **AI Interface:**
+
 ![image](https://github.com/user-attachments/assets/a22abebb-f9fe-46a3-bb61-8b071f724afd)
 ![image](https://github.com/user-attachments/assets/40ac85ed-60bc-4e76-a779-3c3d4440468c)
 

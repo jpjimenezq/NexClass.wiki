@@ -82,20 +82,20 @@ Temporarily store user and session data to improve performance and reduce loadin
 * Sending push notifications and reminders for upcoming sessions, profile updates, or new messages on the platform.
 
 ### 1.3.3 User characteristics
-**Students:**
+* **Students:**
 
-**Age and Educational Level:**
-* Variety of age groups, from young students at basic school levels to adults seeking continuing or professional education.
-* Diverse educational level, ranging from basic education to advanced or specialized levels.
-**Experience:**
-* All types of students with different experiences, from the newest to people with more experience who require some specific information.
+* **Age and Educational Level:**
+* * Variety of age groups, from young students at basic school levels to adults seeking continuing or professional education.
+* * Diverse educational level, ranging from basic education to advanced or specialized levels.
+* **Experience:**
+* * All types of students with different experiences, from the newest to people with more experience who require some specific information.
 
-**Educators:**
+* **Educators:**
 
-**Training and Professional Experience:**
-* Educators with diverse professional experience and academic training, who can range from recent graduates to professionals with years of experience in their field.
-**Competencies:**
-* Educators are expected to have an intermediate to advanced level of competence in their field to manage the high quality of the service, especially in managing their profile, scheduling sessions, and using virtual teaching tools.
-**Motivations:**
-* Educators are looking for platforms that allow them to expand their reach, efficiently manage their time, and offer high-quality educational services.
+* **Training and Professional Experience:**
+* * Educators with diverse professional experience and academic training, who can range from recent graduates to professionals with years of experience in their field.
+* **Competencies:**
+* * Educators are expected to have an intermediate to advanced level of competence in their field to manage the high quality of the service, especially in managing their profile, scheduling sessions, and using virtual teaching tools.
+* **Motivations:**
+* * Educators are looking for platforms that allow them to expand their reach, efficiently manage their time, and offer high-quality educational services.
 

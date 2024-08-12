@@ -99,3 +99,43 @@ Temporarily store user and session data to improve performance and reduce loadin
 * **Motivations:**
 * * Educators are looking for platforms that allow them to expand their reach, efficiently manage their time, and offer high-quality educational services.
 
+### 1.3.4 Limitations
+**Regulatory Policies:**
+* NC is handling a wide range of personal data of people, this development must comply with international regulations such as: the General Data Protection Regulation (GDPR) in the European Union, the California Consumer Privacy Act (CCPA), and other local laws that regulate the collection, storage, and processing of personal data. In addition, depending on the context, Educational Regulations must be complied with.
+
+**Hardware limitations:**
+* Minimum Hardware Requirements for Users: NC must run efficiently on a wide range of user devices, including personal computers, tablets, and mobile phones. So that the majority of the population can easily access this resource.
+
+* Server Requirements: The server where NC is deployed must have sufficient processing capacity, memory, and storage to handle user traffic, transactions, and continuous operation without interruptions.
+
+**Interfaces to Other Applications:**
+* There must be a constant flow of data recognition by the AI, to know and understand what the user in question will be requiring in real time to increase the user experience.
+
+**Parallel Operation:**
+* Horizontal Scalability: The platform must be able to handle multiple operations simultaneously, to handle data in real time and that the communication between the database, user, artificial intelligence and the system itself is adequate and there is no loss of data. so they will require optimizations in the code and infrastructure to maintain performance.
+
+* Data Synchronization: Ensuring data consistency in parallel operations (such as multiple simultaneous requests) can represent a technical challenge and must be handled carefully to avoid inconsistencies.
+
+**Audit Functions:**
+* The system must record the actions carried out by the people who interact with the system, and be able to control any attempt at sabotage or improper action within the program.
+
+**Control Functions:**
+* Access Control: Limitations in the access control system may arise due to the need to balance security with ease of use, ensuring that unauthorized users do not access sensitive information or functionality.
+
+* Supervision and Administration: System administrators may be limited in their ability to perform certain actions due to internal policies or the complexity of the platform control system. This is to ensure that the data is safe from anyone, no matter how important their rank is within the project.
+
+**Signal Handshake Protocols:**
+* Communication in Real Time: Live chat must be managed in real time, since the AI ​​will be attentive to any concerns that the user in question has so that there is no loss of data or errors.
+
+* Uploading and Downloading Educational Materials: If users upload or download files, such as documents or videos, handshake protocols ensure that these files are transferred without errors. 
+
+**Quality Requirements:**
+* Reliability: NC must offer high reliability with the user to keep data secure and the software efficient. However, there may be limitations due to reliance on third-party services such as artificial intelligence. 
+
+* Testing and Validation: The software must undergo rigorous quality tests, so that the final product has the appropriate quality standards.
+
+**Criticality of the Application: **
+* Continuous Availability: The platform must be available continuously and the reliability of the data must be correct so that people can learn the things they really need to learn and not other things.
+
+**Physical/Mental Considerations:**
+* Cognitive Loads: The user interface should be intuitive to minimize cognitive load, but this could be limited by the need to include a large number of functionalities and options in the platform.

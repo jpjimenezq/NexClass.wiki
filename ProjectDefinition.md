@@ -248,4 +248,71 @@ NC: NexClass
 20. **Change Page Theme**
     The system *could* allow users to change the theme of the page for a personalized experience.
 
+## 3.3 Usability requirements
+**Easy navigation**, users such as professors or students should be able to navigate between multiple sections of the platform (profile management, search, scheduling, payments) with no more that 3 clicks form any given page. 
+**Search function efficiency**, the search function should allow users to find relevant educators within 5 seconds after entering search criteria. The system consistency should return  search results within this timeframe, even under peak load conditions of the system.
+**Mobile responsiveness**, the platform should be fully functional and provide optimal user experience on mobile devices with its screen size ranging normally from 10cm to 25cm long.
+**Search result relevance**, NC platform should return relevant educator profiles in response to user queries. Ensuring that 90% of users find the top 3 results to be relevant to their search.
+**Newbie or inicial experience**, new users to the platform should be able to complete the inicial process (that includes profile creation, initial search, and booking) within 5 minutes.
+
+## 3.4 Performance requirements
+**Static Numerical Requirements:**
+* NexClass should support up to 10,000 simultaneous users during peak periods of operations, load testing should verify that the system can handle 10,000 concurrent users without significant degradation in performance, such as slow response times or system outages.
+* The platform must be capable of handling up to 500gb of user data, including profiles, transaction records, and feedback data. Data storage and retrieval operations should be tested to ensure they can efficiently manage up to 500gb of data while maintaining fast access times.
+**Dynamic Numerical Requirements:**
+* Amount of Data Processed Within Certain Time Periods, During peak workload conditions, NCshould be able to handle up to 10 GB of data traffic per hour, including streaming content, file uploads, and downloads.
+* The system must maintain an average response time of less than 5 seconds for user requests (e.g., loading pages, submitting forms) under normal conditions, and less than 10 seconds under peak load conditions.
+* Changes made by users (e.g., scheduling updates, profile edits) should be synchronized across all relevant system components within 1 minute , ensuring real-time data consistency.
+
+## 3.5 Logical database requirements
+**Types of Information Used by Various Functions:**
+* User Management: Information about users, including their names, email addresses, passwords, registration dates, and profile pictures. This is managed in the usuario table.
+* Class Management: Information regarding classes such as title, description, category, date, duration, cost, and modality, managed in the clase table.
+* Reservation System: Information about reservations, including the class reserved, student involved, reservation date, and status. This data is in the reserva table.
+* Payment Processing: Information on payments including the amount, payment method, and date. This data is stored in the pago table.
+* Professor Management: Information about professors, such as their specialties, biography, rating, availability, and pricing. This data is managed in the profesor table.
+* Student Management: Information about students, their user profiles, and favorite classes or professors, found in the estudiante table.
+* Review System: Information on reviews including ratings, comments, and the date of the review. This is managed in the reseña table.
+* Resource Management: Information about resources associated with classes, such as titles, descriptions, types, costs, and URLs, found in the recurso table.
+**Frequency of Use:**
+* User Management: Accessed frequently during user registration, login, and profile updates.
+* Class Management: Regularly accessed by students searching for and booking classes, and by professors managing their offerings.
+* Reservation System: Accessed whenever a student makes or views a reservation.
+* Payment Processing: Accessed during the payment process and for financial record-keeping.
+* Professor Management: Accessed when students search for professors or when professors update their profiles.
+* Student Management: Accessed when students log in, update their profiles, or search for favorite classes/professors.
+* Review System: Accessed whenever a student posts a review or other students view them.
+* Resource Management: Accessed when resources are uploaded or viewed by students.
+**Accessing Capabilities:**
+* Admin Users: Full access to all tables for management and monitoring.
+* Students: Access to usuario, estudiante, clase, reserva, pago, reseña, and recurso tables for actions like viewing, booking, paying, and reviewing classes.
+* Professors: Access to usuario, profesor, clase, reseña, and recurso tables for actions like managing their profile, classes, and resources.
+* System Components: Automated access to all tables for processes such as payment processing, sending notifications, and generating reports.
+*Data Entities and Their Relationships:**
+* Entities: The primary entities include usuario, profesor, estudiante, clase, reserva, pago, reseña, and recurso.
+* Relationships:
+* Each usuario can be linked to a profesor or estudiante.
+* Each profesor offers multiple clase.
+* Each estudiante can reserve multiple clase through reserva.
+* Each reserva has an associated pago.
+* Each clase can have multiple reseña.
+* Each clase can be linked to multiple recurso.
+**Integrity Constraints:**
+* Primary Key Constraints: Each table has a primary key (UsuarioID, ProfesorID, EstudianteID, ClaseID, ReservaID, PagoID, ReseñaID, RecursoID) ensuring the uniqueness of records.
+* Foreign Key Constraints:
+* EstudianteID in reseña, reserva, and pago tables.
+* ProfesorID in the clase table.
+* ClaseID in reserva, reseña, and recurso tables.
+* ReservaID in pago.
+* Not Null Constraints: Fields such as Nombre, Correo, Contraseña, Titulo, Fecha are mandatory.
+* Unique Constraints: Fields like Correo must be unique to prevent duplicate user registrations.
+* Referential Integrity: Ensuring that references between tables are consistent and that no orphan records exist.
+**Data Retention Requirements:**
+* User Data: Retained indefinitely, with the option for users to request account deletion, which anonymizes personal data but retains transactional records for auditing.
+* Class and Reservation Data: Retained indefinitely for historical reference, reporting, and compliance purposes.
+* Payment Records: Retained for a minimum of 5 years to comply with financial regulations.
+* Reviews: Retained indefinitely as long as the associated class or professor profile exists.
+* Resources: Retained as long as the associated class is active or relevant. Can be archived or deleted as needed.
+
+
 

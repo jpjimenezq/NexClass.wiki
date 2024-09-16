@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* The deliverable was succesfully made
 ### What are you going to do this week?
-* 
+* Strat to see how can i implement new requirements in the code and start reading the 2nd deliverable
 ### Are there any obstacles in the way?
-* 
+* nope
 ***
 
 ## Andres Felipe Prieto Lozano

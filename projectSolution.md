@@ -9,6 +9,7 @@
 ## 1.3 Data Model
 ![Data Model](https://github.com/user-attachments/assets/841f1259-b85d-4545-9b59-dd71cb9d64b0)
 
-# 2 [Mockups](photosMockups)
+# 2 Mockups
+https://www.figma.com/proto/JwFO6GTPfYcnQmB8bEP5NO/Untitled?node-id=0-1&t=dEjmgnS53uV1RbzG-1
 
 # 3 Video

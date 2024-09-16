@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Profile requirement and help my colleagues
 ### What are you going to do this week?
-* 
+* Continue helping colleagues and researching how to make new requirements
 ### Are there any obstacles in the way?
-* 
+* Organize my time
 
 ***
 

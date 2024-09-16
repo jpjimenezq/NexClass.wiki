@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* finish login
 ### What are you going to do this week?
-* 
+* start seeing more requirements and how to implement them
 ### Are there any obstacles in the way?
-* 
+* no
 ***
 
 ## Andres Felipe Prieto Lozano

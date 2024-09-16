@@ -16,7 +16,7 @@
 ### What are you going to do this week?
 * searching tutorial to implement the ranking system
 ### Are there any obstacles in the way?
-* nope
+* trouble with timing meeting with my team 
 ***
 
 ## Andres Felipe Prieto Lozano

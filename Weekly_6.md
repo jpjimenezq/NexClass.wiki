@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Finishing login with settings and developing profile and credentials
 ### What are you going to do this week?
-* 
+* I will finish the requirement and continue creating views
 ### Are there any obstacles in the way?
-* 
+* Interacting with my team
 
 ***
 

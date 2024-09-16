@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* I started the figma of the design of our page
 ### What are you going to do this week?
-* 
+* I will start the development of my functionality
 ### Are there any obstacles in the way?
-* 
+* The only difficulty is thinking about the design
 
 ***
 

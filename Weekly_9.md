@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* help making the diagrams 
 ### What are you going to do this week?
-* 
+* searching tutorial to implement the ranking system
 ### Are there any obstacles in the way?
-* 
+* nope
 ***
 
 ## Andres Felipe Prieto Lozano

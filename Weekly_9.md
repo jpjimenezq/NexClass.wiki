@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* I only made the diagrams
 ### What are you going to do this week?
-* 
+* Watch webscrapig tutorials and start with delivery 2
 ### Are there any obstacles in the way?
-* 
+* Communication with my team for delivery
 
 ***
 

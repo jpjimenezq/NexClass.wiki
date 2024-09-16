@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* Help finishing login 
 ### What are you going to do this week?
-* 
+* Continue learning more about django
 ### Are there any obstacles in the way?
-* 
+* no
 ***
 
 ## Andres Felipe Prieto Lozano

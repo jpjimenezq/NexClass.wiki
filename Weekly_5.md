@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* We should keep focus in the things we can implement in the code 
 ### What should we start doing (process improvements)?
-* 
+* Start learning more about django and its good practices
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+* we should stop working without good communication within the team

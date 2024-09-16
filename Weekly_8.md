@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* I researched where I will do the webscraping and with which library
 ### What are you going to do this week?
-* 
+* I started doing the webscraping development outside the project
 ### Are there any obstacles in the way?
-* 
+* Organize my time
 
 ***
 

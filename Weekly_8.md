@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* i started seeing how can i implement new requirements
 ### What are you going to do this week?
-* 
+* search with different filters
 ### Are there any obstacles in the way?
-* 
+* no
 ***
 
 ## Andres Felipe Prieto Lozano

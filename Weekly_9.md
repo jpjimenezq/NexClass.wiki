@@ -35,4 +35,4 @@
 ### What should we start doing (process improvements)?
 * we should be more organized with the requirements 
 ### What should we stop doing (process problems and bottlenecks)?).
-*we should stop disorganizing the code woth the commits 
+* we should stop disorganizing the code woth the commits 

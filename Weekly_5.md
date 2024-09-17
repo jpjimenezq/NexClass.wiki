@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* Started to implement the favorites view in the app
 ### What are you going to do this week?
-* 
+* Continue making favorites app
 ### Are there any obstacles in the way?
-* 
+* lack of django knowledge
 
 ***
 

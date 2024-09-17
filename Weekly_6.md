@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* Trying to implement the Favorites app
 ### What are you going to do this week?
-* 
+* investigate the implementation of the google calendar api
 ### Are there any obstacles in the way?
-* 
+* The credentiasl and tokens are difficult to understand
 
 ***
 

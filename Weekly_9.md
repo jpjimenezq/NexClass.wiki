@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* We were able to develop the login/register with django's own authentication system
 ### What are you going to do this week?
-* 
+* I will finish the favorites, the visualization of teachers and classes, creation of calls, in addition to adding classes and favorite teachers
 ### Are there any obstacles in the way?
-* 
+* Not this time, because we already have the login correct
 
 ***
 

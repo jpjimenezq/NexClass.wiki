@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* continue to implement new things to the code 
 ### What should we start doing (process improvements)?
-* 
+* we should be more organized with the requirements 
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+*we should stop disorganizing the code woth the commits 

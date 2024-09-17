@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* Dig deeper into different ways to fix login and registration
 ### What are you going to do this week?
-* 
+* This week I won't be able to spend any more time without fixing the login, so I will proceed to change it
 ### Are there any obstacles in the way?
-* 
+* We do not use django's own libraries for authentication
 
 ***
 

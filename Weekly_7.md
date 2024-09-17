@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* finish understanding how the api works
 ### What are you going to do this week?
-* 
+* finish implementing Favorites app to start with the api
 ### Are there any obstacles in the way?
-* 
+* The data of the user who logs in is not being saved.
 
 ***
 

@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* We should continue making requirements 
 ### What should we start doing (process improvements)?
-* 
+* we should start communicating a bit more 
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+*we should stop focusing on stuff that dosent add to the code.

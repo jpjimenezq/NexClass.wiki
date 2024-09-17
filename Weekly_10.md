@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* Completed everything proposed
 ### What are you going to do this week?
-* 
+* implement a calendar system with schedules, so that the teacher can create classes with respective schedules
 ### Are there any obstacles in the way?
-* 
+* NO
 
 ***
 

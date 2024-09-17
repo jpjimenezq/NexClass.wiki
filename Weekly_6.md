@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* we should communicate more when adding things to the code
 ### What should we start doing (process improvements)?
-* 
+* we should start testing stuff
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+*Stop doing changes without telling the team 

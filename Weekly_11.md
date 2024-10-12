@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+* the last week i was creating the schedule system
 ### What are you going to do this week?
-* 
+* continue creating the schedule system
 ### Are there any obstacles in the way?
-* 
+* the system is not generating the right hour schedule
 
 ***
 

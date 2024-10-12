@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* trying to resolve some problems about the schedule system
+*
 ### What are you going to do this week?
-* Correct some logical errors that we have, styles, visualization, etc
+* 
 ### Are there any obstacles in the way?
-* no
+* 
 
 ***
 
@@ -21,11 +21,11 @@
 
 ## Andres Felipe Prieto Lozano
 ### What did you do last week?
-* 
+*  trying to resolve some problems about the schedule system
 ### What are you going to do this week?
-* 
+* Correct some logical errors that we have, styles, visualization, etc
 ### Are there any obstacles in the way?
-* 
+* no
 
 ***
 

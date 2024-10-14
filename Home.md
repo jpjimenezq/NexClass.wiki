@@ -4,7 +4,7 @@ Welcome to the NexClass wiki!
  
 1. [Deliverable 1: Project definition and Software Requirements Specification](ProjectDefinition)
 2. [Deliverable 2: Solution design and Functionality preview](projectSolution)
-3. [Deliverable 3: MVP](#)
+3. [Deliverable 3: MVP](MVP)
 4. [Deliverable 4: MVP + Documentation](#)
  
 # Reports

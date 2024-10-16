@@ -16,7 +16,11 @@ Slogan: "Where personalized learning meets excellence."
 
 Vision: "To be the leading platform that connects learners with exceptional professionals, fostering an environment where personalized education empowers individuals to achieve their highest potential."
 
-Typography:
+Typography: Space Mono
+
+Color Palette: 
+![image](https://github.com/user-attachments/assets/a1c5fe40-2592-4338-909d-536c27205537)
+
 
 # 4. Video 
 # 5. Project Management

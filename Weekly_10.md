@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+*  Completed and corrected some errors in my implementations
 ### What are you going to do this week?
-* 
+* start to look some requirements to work  
 ### Are there any obstacles in the way?
-* 
+* no 
 ***
 
 ## Andres Felipe Prieto Lozano
@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* Continue to keep up the good communication 
 ### What should we start doing (process improvements)?
-* 
+* Strat focusing on each requirements
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+*there are no problems 

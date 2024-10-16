@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* start to see in which requirements i could implement 
 ### What are you going to do this week?
-* 
+* im gonna implement multiple things, the blogs of the teachers and the function to change the theme.
 ### Are there any obstacles in the way?
-* 
+* Tring to see what things i have to modify 
 ***
 
 ## Andres Felipe Prieto Lozano
@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* Keep up the good work and good communication
 ### What should we start doing (process improvements)?
-* 
+* we should start to work in diferent things, no the same ones, each member with its oun requirement
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+* Nothing at all

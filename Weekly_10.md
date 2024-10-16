@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Finish videos of webscraping
 ### What are you going to do this week?
-* 
+* I am start develop of scraping
 ### Are there any obstacles in the way?
-* 
+* no
 
 ***
 

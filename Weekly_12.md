@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-*
+* Implement the chatbot
 ### What are you going to do this week?
-* 
+* Teachers' chat development
 ### Are there any obstacles in the way?
-* 
+* no
 
 ***
 

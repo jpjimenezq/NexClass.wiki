@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Problems in webscraping development
 ### What are you going to do this week?
-* 
+* Chatbot development
 ### Are there any obstacles in the way?
-* 
+* With webscraping process
 
 ***
 

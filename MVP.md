@@ -1,9 +1,23 @@
 # 1. Architecture & Data
 ## 1.1 Deployment Diagram
-## 1.2. Component Diagram 
+![Copia de Diagrama de despliegue drawio](https://github.com/user-attachments/assets/3abc0ee5-ca7f-4dcb-b668-af9b630feae0)
+
+## 1.2.  Component Diagram 
+![Copia de Diagrama de componentes NexClass drawio](https://github.com/user-attachments/assets/f5c62908-4cab-49e5-b002-e77ad07e61ba)
+
 ## 1.3. Data Model
+
 # 2. Corporate Image
-# 3. Repository
+## 2.1. Bran identity
+Logo:
+![default_profile](https://github.com/user-attachments/assets/0362e35c-7ec0-4874-96d5-762d468417e6)
+
+Slogan: "Where personalized learning meets excellence."
+
+Vision: "To be the leading platform that connects learners with exceptional professionals, fostering an environment where personalized education empowers individuals to achieve their highest potential."
+
+Typography:
+
 # 4. Video 
 # 5. Project Management
 ## 5.1. Backlog

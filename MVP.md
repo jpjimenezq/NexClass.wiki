@@ -10,7 +10,10 @@
 
 # 2. Corporate Image
 ## 2.1. Bran identity
-Logo:
+### Logo:
+logo principal:
+![image](https://github.com/user-attachments/assets/e58cd8a5-32d2-42c1-9ecd-9f29d9451b98)
+logo alternativo:
 ![default_profile](https://github.com/user-attachments/assets/0362e35c-7ec0-4874-96d5-762d468417e6)
 
 Slogan: "Where personalized learning meets excellence."

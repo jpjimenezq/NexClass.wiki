@@ -6,6 +6,7 @@
 ![Copia de Diagrama de componentes NexClass drawio](https://github.com/user-attachments/assets/f5c62908-4cab-49e5-b002-e77ad07e61ba)
 
 ## 1.3. Data Model
+![2 1](https://github.com/user-attachments/assets/aeb281b6-1cdc-46f8-8c83-2be5f9f981ee)
 
 # 2. Corporate Image
 ## 2.1. Bran identity

@@ -1,16 +1,53 @@
 # 1. Project Requirements
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a41d0d17-7fff-59a9-4e23-aa49893173bc"><div dir="ltr" style="margin-left:0pt;" align="left">
-Requirementidentifier | Requirement | Developed (Yes / No)
--- | -- | --
-#1 | Scalability: | NO
-#2 | Data Storage and Management | NO
-#3 | Data Proccesing | NO
-#4 | Performance and Response Time | NO
-#5 | Profile and credential modification | YES
+| Identifier | Requirement | Developed (Yes / No) |
+|---------------|------------------|------------------------|
+|#1|Login/Register|Yes|
+|#2|Search with Different Filters|Yes|
+|#3|Add Favouritw Teacher or Category|Yes|
+|#4|Rating|Yes|
+|#5|Profile and Credential Modification|Yes|
+|#6|View Teacher and Course Data|Yes|
+|#7|Class Reservation or Classes|Yes|
+|#8|Payment System|No|
+|#9|Student Resources system|yes
+|#10|Chat with AI to Understand which Professional to Look for|Yes|
+|#11|Create Call or Meeting ( Teams, Meet, Zoom, etc)|Yes|
+|#12|Chat with Professionals|Yes|
+|#13|Notification System|Yes|
+|#14|Teacher Comparison System|Yes|
+|#15|Personal Blog for Teachers Only|Yes|
+|#16|Ranking System|Yes|
+|#17|Sale of Courses or Extra Content|No|
+|#18|Change Language|No|
+|#19|Tests ( Quiz or Exam )|Yes|
+|#20|change Page Theme|Yes|
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+# 2. Infographic 
+
+# 3. System Design
+
+## 3.1 Development View
+## 3.2 Implementation View
+## 3.3 Data Model
+
+# 4. Usability Analysis
+| Comment/Observation | Posible improvement action | Improvement Implementation (Yes / No) |
+| --------------------| ---------------------------| ------------------------------------- |
+
+# 5. Future Work
+
+# 6. Repository
+
+# 7. Video
+
+#8. Project Management 
+
+## 8.1 Backlog
+## 8.2 Weekly Meetings
+## 8.3 Retrospective
+
+# 9. Sprint Review
+
+
+

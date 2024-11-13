@@ -42,7 +42,7 @@
 
 # 7. Video
 
-#8. Project Management 
+# 8. Project Management 
 
 ## 8.1 Backlog
 ## 8.2 Weekly Meetings

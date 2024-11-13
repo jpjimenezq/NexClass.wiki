@@ -24,6 +24,8 @@
 |#20|change Page Theme|Yes|
 
 # 2. Infographic 
+![NexClassssss](https://github.com/user-attachments/assets/d2c74568-82bb-456e-85c6-16b471856cb5)
+
 
 # 3. System Design
 

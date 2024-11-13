@@ -71,6 +71,7 @@ Offline Access: Provide students with the option to download course materials or
 https://github.com/jpjimenezq/NexClass
 
 # 7. Video
+https://youtu.be/j7DfYwrBQ1Q
 
 # 8. Project Management 
 

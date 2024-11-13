@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Look at the things I need to keep in mind for deploying
 ### What are you going to do this week?
-* 
+* Deploy
 ### Are there any obstacles in the way?
-* 
+* There are some database errors in deployment
 
 ***
 

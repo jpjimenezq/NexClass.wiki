@@ -30,7 +30,8 @@
 # 3. System Design
 
 ## 3.1 Development View
-![Diagrama de despliegue drawio (2)](https://github.com/user-attachments/assets/5db4e0a4-14d1-48e4-875a-9be25184df71)
+![image](https://github.com/user-attachments/assets/c37f9e4e-d0cc-4f3b-975c-2abdb57bf739)
+
 
 ## 3.2 Implementation View
 ![Diagrama de componentes NexClass drawio (5)](https://github.com/user-attachments/assets/aad0fd19-8b40-468c-b787-46731cb0fb91)

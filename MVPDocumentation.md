@@ -43,7 +43,7 @@
 | --------------------| ---------------------------| ------------------------------------- |
 |The user had difficulty understanding the registration process; the secure password creation instructions were confusing.|Include clearer help messages for creating secure passwords and add a password strength indicator.|Yes|
 |The user mentioned that the search filters are not intuitive and could not find the experience level filter for teachers.|Reorganize the search filters and add a brief description for each; add the experience level filter.|Yes|
-|The user tried to add a teacher to favorites but did not receive any visual confirmation.|Include an animation or notification that confirms when a teacher or category has been added to favorites.|No|
+|The user tried to add a teacher to favorites but did not receive any visual confirmation.|Include an animation or notification that confirms when a teacher or category has been added to favorites.|Yes|
 |The user could not find the button to rate the teacher after finishing the class.|Make the rating button more visible and send a notification after each session reminding users they can rate their experience.|No|
 |Users found the profile editing interface confusing and it was unclear where to update their credentials.|Simplify the profile editing interface and organize credential modification fields in a separate, visible section.|Yes|
 |The user indicated that the information on teachers is limited and would like to see reviews and certifications.|Add additional sections for user reviews and a section for certifications or professional experience.|No|

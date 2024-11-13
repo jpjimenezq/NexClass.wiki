@@ -41,6 +41,18 @@
 # 4. Usability Analysis
 | Comment/Observation | Posible improvement action | Improvement Implementation (Yes / No) |
 | --------------------| ---------------------------| ------------------------------------- |
+|The user had difficulty understanding the registration process; the secure password creation instructions were confusing.|Include clearer help messages for creating secure passwords and add a password strength indicator.|Yes|
+|The user mentioned that the search filters are not intuitive and could not find the experience level filter for teachers.|Reorganize the search filters and add a brief description for each; add the experience level filter.|Yes|
+|The user tried to add a teacher to favorites but did not receive any visual confirmation.|Include an animation or notification that confirms when a teacher or category has been added to favorites.|No|
+|The user could not find the button to rate the teacher after finishing the class.|Make the rating button more visible and send a notification after each session reminding users they can rate their experience.|No|
+|Users found the profile editing interface confusing and it was unclear where to update their credentials.|Simplify the profile editing interface and organize credential modification fields in a separate, visible section.|Yes|
+|The user indicated that the information on teachers is limited and would like to see reviews and certifications.|Add additional sections for user reviews and a section for certifications or professional experience.|No|
+|Some users commented that the booking system does not show real-time availability, causing confusion.|Implement a real-time availability feature to show teachers’ open time slots.|No|
+|The user did not understand how to use the AI chat and was unsure how to ask questions.|Provide clear instructions on how to interact with the AI and examples of questions they can ask.|Yes|
+|Users mentioned they did not receive important notifications about changes to their bookings.|Improve the notification system and allow users to set notification preferences for booking updates and other alerts.|Yes|
+|The user could not find the option to change the language of the interface.|Make the language change option more visible on the settings page or in the application header.|Yes|
+|The user found it difficult to compare teachers, as there is no feature to view multiple teachers' profiles side-by-side. They expressed that a comparison view would help them make more informed decisions.|Implement a teacher comparison feature that allows users to select multiple teachers and view key details (e.g., ratings, experience, price per session, specializations) side-by-side. Include a "Compare" button on each teacher’s profile to make this option accessible, and the AI helps.|Yes|
+
 
 # 5. Future Work
 Gamification: Implement a system of achievements and rewards to motivate students by recognizing their progress and engagement in courses, fostering a more interactive and enjoyable learning experience.

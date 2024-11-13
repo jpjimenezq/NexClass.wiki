@@ -30,6 +30,7 @@
 ## 3.1 Development View
 ## 3.2 Implementation View
 ## 3.3 Data Model
+![reviews app (1)](https://github.com/user-attachments/assets/2b1ff1d8-d43c-4ac0-9fc0-cd128c987784)
 
 # 4. Usability Analysis
 | Comment/Observation | Posible improvement action | Improvement Implementation (Yes / No) |

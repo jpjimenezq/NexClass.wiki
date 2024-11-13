@@ -10,7 +10,7 @@
 |#6|View Teacher and Course Data|Yes|
 |#7|Class Reservation or Classes|Yes|
 |#8|Payment System|No|
-|#9|Student Resources system|yes
+|#9|Student Resources system|yes|
 |#10|Chat with AI to Understand which Professional to Look for|Yes|
 |#11|Create Call or Meeting ( Teams, Meet, Zoom, etc)|Yes|
 |#12|Chat with Professionals|Yes|
@@ -19,7 +19,7 @@
 |#15|Personal Blog for Teachers Only|Yes|
 |#16|Ranking System|Yes|
 |#17|Sale of Courses or Extra Content|No|
-|#18|Change Language|No|
+|#18|Change Language|Yes|
 |#19|Tests ( Quiz or Exam )|Yes|
 |#20|change Page Theme|Yes|
 

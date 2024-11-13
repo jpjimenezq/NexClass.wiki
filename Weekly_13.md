@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Check for bugs on the page
 ### What are you going to do this week?
-* 
+* Finish the styles
 ### Are there any obstacles in the way?
-* 
+* None
 
 ***
 

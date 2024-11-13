@@ -37,6 +37,17 @@
 | --------------------| ---------------------------| ------------------------------------- |
 
 # 5. Future Work
+Gamification: Implement a system of achievements and rewards to motivate students by recognizing their progress and engagement in courses, fostering a more interactive and enjoyable learning experience.
+
+Discussion Forums or Communities: Create a space where students can interact with each other and instructors, ask questions, and discuss course-related topics, enhancing collaboration and peer learning.
+
+Certificates of Completion: Automatically issue certificates upon course completion, providing students with verifiable credentials that can be shared with employers or added to their professional profiles.
+
+Payment and Subscription System: Integrate a secure payment gateway to allow students to pay for courses and subscribe to monthly or annual plans, offering flexible access to course content and features.
+
+Mobile App: Develop a mobile application to provide students with access to courses and content on the go, improving accessibility and engagement.
+
+Offline Access: Provide students with the option to download course materials or videos for offline viewing, helping those with limited internet access.
 
 # 6. Repository
 

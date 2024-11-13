@@ -76,6 +76,11 @@ https://github.com/jpjimenezq/NexClass
 
 ## 8.1 Backlog
 ## 8.2 Weekly Meetings
+![image](https://github.com/user-attachments/assets/d81bf26c-4478-4f3f-9ad3-a91d641ca08b)
+![image](https://github.com/user-attachments/assets/57d9f67f-5ea3-4efa-a6e8-b2b49d78ab7f)
+![image](https://github.com/user-attachments/assets/076ac4e5-23aa-4c98-abfb-1f2c953084ec)
+![image](https://github.com/user-attachments/assets/9c4f1658-dedc-412d-a40b-5474bd15ac92)
+
 ## 8.3 Retrospective
 
 # 9. Sprint Review

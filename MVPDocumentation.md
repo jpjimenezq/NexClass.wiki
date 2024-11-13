@@ -50,6 +50,7 @@ Mobile App: Develop a mobile application to provide students with access to cour
 Offline Access: Provide students with the option to download course materials or videos for offline viewing, helping those with limited internet access.
 
 # 6. Repository
+https://github.com/jpjimenezq/NexClass
 
 # 7. Video
 

@@ -2,11 +2,11 @@
 
 ## Juan Pablo Jimenez Quiroz
 ### What did you do last week?
-* 
+* Finish the styles
 ### What are you going to do this week?
-* 
+* See what things you can prepare to deploy
 ### Are there any obstacles in the way?
-* 
+* None
 
 ***
 

@@ -16,7 +16,7 @@
 ### What are you going to do this week?
 * trying to see how to implement the things i want 
 ### Are there any obstacles in the way?
-* time
+* time and stress
 ***
 
 ## Andres Felipe Prieto Lozano

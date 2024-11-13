@@ -12,11 +12,11 @@
 
 ## Samuel Santamaria Suarez
 ### What did you do last week?
-* 
+* see what things to implement on the app
 ### What are you going to do this week?
-* 
+*  implement multiple languages and a logout botton
 ### Are there any obstacles in the way?
-* 
+* the code was extremely full of things so my only obstacle was finding the way to implement things
 ***
 
 ## Andres Felipe Prieto Lozano
@@ -31,8 +31,8 @@
 
 ## Team retrospective 
 ### What should we continue to do (best practices)?
-* 
+* keep up the great communication and good coding practices
 ### What should we start doing (process improvements)?
-* 
+* nothing so far so good with everythong
 ### What should we stop doing (process problems and bottlenecks)?).
-*
+* nothing so far so good with everythong

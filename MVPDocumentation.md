@@ -30,6 +30,8 @@
 # 3. System Design
 
 ## 3.1 Development View
+![Diagrama de despliegue drawio (2)](https://github.com/user-attachments/assets/5db4e0a4-14d1-48e4-875a-9be25184df71)
+
 ## 3.2 Implementation View
 ## 3.3 Data Model
 ![reviews app (1)](https://github.com/user-attachments/assets/2b1ff1d8-d43c-4ac0-9fc0-cd128c987784)
